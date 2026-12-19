@@ -5,8 +5,8 @@ OUT_FILE = os.path.join(OUT_DIR, "entry.txt")
 
 # The pillow's alibi, spoken by the pillow itself. Gate: 1-160 characters.
 LINE = (
-    "You told me about Brenda at 3 a.m. with your face in me, and I've never told a soul. "
-    "Ask why you're late one more time and that streak ends."
+    "You're late because I held you? You told me about Brenda at 3 a.m. with your face in me, "
+    "and I've never told a soul. Ask again and that streak ends."
 )
 
 
